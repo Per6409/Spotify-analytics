@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+tracker.db
+backend/.env
+frontend/node_modules/
+frontend/tracker.db
+node_modules/
+.env

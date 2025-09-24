@@ -1,0 +1,2 @@
+backend: python backend/dev_runner.py
+frontend: cd frontend && npm run dev
